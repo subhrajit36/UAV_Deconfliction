@@ -1,6 +1,6 @@
 # UAV Deconfliction System
 
-This repository contains a Python-based solution for the FlytBase Robotics Assignment 2025, implementing a strategic deconfliction system for UAVs in shared airspace. The system checks for spatial and temporal conflicts between a primary drone mission and simulated flight schedules, with visualization of trajectories.
+This repository contains a Python-based approach, implementing a strategic deconfliction system for UAVs in shared airspace. The system checks for spatial and temporal conflicts between a primary drone mission and simulated flight schedules, with visualization of trajectories.
 
 ## Overview
 - **Objective**: Design a system to verify the safety of a drone's waypoint mission by detecting conflicts in 3D space and time.
