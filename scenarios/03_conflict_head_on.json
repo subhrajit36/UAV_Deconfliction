@@ -1,0 +1,20 @@
+{
+  "name": "Conflict: head-on",
+  "description": "Two drones fly the same corridor in opposite directions, offset by only 2 m sideways and 2 m in altitude. They meet in the middle at t = 30 s.",
+  "safety_buffer": 10,
+  "expected_status": "conflict detected",
+  "primary": {
+    "flight_id": "PRIMARY",
+    "t_start": 0,
+    "t_end": 60,
+    "waypoints": [[0, 0, 50], [300, 0, 50]]
+  },
+  "flights": [
+    {
+      "flight_id": "DRN-101",
+      "t_start": 0,
+      "t_end": 60,
+      "waypoints": [[300, 2, 52], [0, 2, 52]]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav-deconfliction"
+version = "1.0.0"
+description = "Strategic deconfliction of drone waypoint missions in shared airspace (3D space + time)."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Subhrajit Mahana" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+uav-deconfliction = "uav_deconfliction.cli:main"
+
+[tool.setuptools]
+packages = ["uav_deconfliction"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

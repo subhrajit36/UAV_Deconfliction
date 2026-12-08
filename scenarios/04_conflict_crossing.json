@@ -1,0 +1,26 @@
+{
+  "name": "Conflict: crossing traffic",
+  "description": "The primary flies an L-shaped route that climbs on the last leg. A crossing drone reaches (100, 50) at the same moment as the primary. A high-altitude transit flight shares the same plan-view area but stays 60 m above, so it is not a conflict.",
+  "safety_buffer": 10,
+  "expected_status": "conflict detected",
+  "primary": {
+    "flight_id": "PRIMARY",
+    "t_start": 0,
+    "t_end": 120,
+    "waypoints": [[0, 0, 30], [100, 0, 30], [100, 100, 30], [0, 100, 45]]
+  },
+  "flights": [
+    {
+      "flight_id": "CROSS-17",
+      "t_start": 40,
+      "t_end": 80,
+      "waypoints": [[150, 50, 30], [50, 50, 30]]
+    },
+    {
+      "flight_id": "TRANSIT-90",
+      "t_start": 0,
+      "t_end": 120,
+      "waypoints": [[0, 50, 90], [200, 50, 90]]
+    }
+  ]
+}

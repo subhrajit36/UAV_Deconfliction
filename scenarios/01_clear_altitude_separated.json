@@ -1,0 +1,20 @@
+{
+  "name": "Clear: altitude separation",
+  "description": "Seen from above, the two routes cross at (100, 100) at the same moment (t = 50 s). The other drone is 40 m higher, so in 3D the drones never come within the 10 m buffer.",
+  "safety_buffer": 10,
+  "expected_status": "clear",
+  "primary": {
+    "flight_id": "PRIMARY",
+    "t_start": 0,
+    "t_end": 100,
+    "waypoints": [[0, 100, 40], [200, 100, 40]]
+  },
+  "flights": [
+    {
+      "flight_id": "SURVEY-22",
+      "t_start": 0,
+      "t_end": 100,
+      "waypoints": [[100, 0, 80], [100, 200, 80]]
+    }
+  ]
+}

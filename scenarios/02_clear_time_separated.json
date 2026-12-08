@@ -1,0 +1,20 @@
+{
+  "name": "Clear: time separation",
+  "description": "The two routes cross at the same altitude, but the other drone passes the crossing point 30 s before the primary arrives. The spatial check reports a path crossing (advisory); the temporal check confirms the drones are never closer than about 42 m.",
+  "safety_buffer": 10,
+  "expected_status": "clear",
+  "primary": {
+    "flight_id": "PRIMARY",
+    "t_start": 0,
+    "t_end": 100,
+    "waypoints": [[0, 100, 40], [200, 100, 40]]
+  },
+  "flights": [
+    {
+      "flight_id": "DELIVERY-05",
+      "t_start": 0,
+      "t_end": 100,
+      "waypoints": [[100, 140, 40], [100, -60, 40]]
+    }
+  ]
+}

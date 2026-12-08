@@ -1,0 +1,20 @@
+=== Clear: altitude separation ===
+Mission PRIMARY: CLEAR (safety buffer 10)
+  No other flight comes within the safety buffer.
+
+=== Clear: time separation ===
+Mission PRIMARY: CLEAR (safety buffer 10)
+  [advisory] Route crosses DELIVERY-05's route but never at the same time (closest actual separation 42.43 at t=35.00).
+
+=== Conflict: head-on ===
+Mission PRIMARY: CONFLICT DETECTED (safety buffer 10)
+  [1] Conflict with DRN-101 from t=29.04 to t=30.96 (1.92 s). Closest approach 2.83 at t=30.00: primary at (150.0, 0.0, 50.0), DRN-101 at (150.0, 2.0, 52.0).
+
+=== Conflict: crossing traffic ===
+Mission PRIMARY: CONFLICT DETECTED (safety buffer 10)
+  [1] Conflict with CROSS-17 from t=57.07 to t=62.71 (5.64 s). Closest approach 0.39 at t=59.89: primary at (100.0, 50.3, 30.0), CROSS-17 at (100.3, 50.0, 30.0).
+
+=== Conflict: busy airspace survey ===
+Mission PRIMARY: CONFLICT DETECTED (safety buffer 10)
+  [1] Conflict with INSPECT-01 from t=82.86 to t=88.57 (5.71 s). Closest approach 0.00 at t=85.71: primary at (150.0, 50.0, 40.0), INSPECT-01 at (150.0, 50.0, 40.0).
+  [2] Conflict with DELIVERY-12 from t=177.52 to t=180.00 (2.48 s). Closest approach 7.53 at t=178.76: primary at (125.7, 100.0, 40.0), DELIVERY-12 at (120.0, 105.0, 40.0).

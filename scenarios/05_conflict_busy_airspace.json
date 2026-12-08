@@ -1,0 +1,39 @@
+{
+  "name": "Conflict: busy airspace survey",
+  "description": "The primary flies a lawn-mower survey pattern among four other drones. INSPECT-01 hovers at (150, 50) from t = 70 s to t = 95 s, exactly when the survey passes (explicit waypoint_times). DELIVERY-12 crosses the last survey leg too closely. PATROL-03 flies a parallel track 12 m away (a near miss, but outside the buffer), and CARGO-07 transits 50 m higher.",
+  "safety_buffer": 10,
+  "expected_status": "conflict detected",
+  "primary": {
+    "flight_id": "PRIMARY",
+    "t_start": 0,
+    "t_end": 200,
+    "waypoints": [[0, 0, 40], [200, 0, 40], [200, 50, 40], [0, 50, 40], [0, 100, 40], [200, 100, 40]]
+  },
+  "flights": [
+    {
+      "flight_id": "INSPECT-01",
+      "t_start": 50,
+      "t_end": 115,
+      "waypoints": [[250, 50, 40], [150, 50, 40], [150, 50, 40], [250, 50, 40]],
+      "waypoint_times": [50, 70, 95, 115]
+    },
+    {
+      "flight_id": "DELIVERY-12",
+      "t_start": 160,
+      "t_end": 200,
+      "waypoints": [[120, 180, 40], [120, 20, 40]]
+    },
+    {
+      "flight_id": "PATROL-03",
+      "t_start": 0,
+      "t_end": 60,
+      "waypoints": [[0, -12, 40], [200, -12, 40]]
+    },
+    {
+      "flight_id": "CARGO-07",
+      "t_start": 0,
+      "t_end": 200,
+      "waypoints": [[-50, 50, 90], [250, 50, 90]]
+    }
+  ]
+}
