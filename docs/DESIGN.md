@@ -170,8 +170,8 @@ that passes the bounding-box test.
 
 ## 5. Testing strategy
 
-There are 138 automated tests (`pytest`), run in CI on Linux and Windows with
-Python 3.9 and 3.12.
+There are 138 automated tests (`pytest`), run in CI on Linux (Python 3.12 and
+3.14) and Windows (Python 3.9 and 3.12).
 
 | Layer | What is tested |
 |---|---|
